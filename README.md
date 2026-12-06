@@ -13,7 +13,7 @@
   <a href="requirements.txt"><img src="https://img.shields.io/badge/Python-3.13-3776AB.svg?logo=python&logoColor=white" alt="Python 3.13"/></a>
   <a href="CITATION.cff"><img src="https://img.shields.io/badge/citation-CITATION.cff-blue.svg" alt="Citation metadata"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code%20license-MIT-blue.svg" alt="MIT license"/></a>
-  <img src="https://img.shields.io/badge/status-submission--ready-orange.svg" alt="Submission-ready status"/>
+  <img src="https://img.shields.io/badge/artifact-public%20reproducibility-blue" alt="Public reproducibility companion"/>
 </p>
 
 <p align="center">
